@@ -1,0 +1,23 @@
+{
+  "name": "outlook-web-windows",
+  "description": "Outlook.com desktop app for Windows. Loads outlook.live.com in a native Tauri / WebView2 shell.",
+  "author": {
+    "name": "Taylor Ivanoff"
+  },
+  "version": "0.1.0",
+  "repository": "https://github.com/taylorivanoff/outlook-web-windows",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/run-tauri.cjs dev",
+    "start": "node scripts/run-tauri.cjs dev",
+    "build": "node scripts/run-tauri.cjs build",
+    "tauri": "node scripts/run-tauri.cjs",
+    "release": "node scripts/run-tauri.cjs build",
+    "bump": "node scripts/bump-version.cjs",
+    "icon": "node scripts/run-tauri.cjs icon icon.png"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}
