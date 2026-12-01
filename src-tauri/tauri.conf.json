@@ -49,7 +49,7 @@
   },
   "plugins": {
     "updater": {
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEMyRjMzMEMzREEzQjJBMzIKUldReUtqdmF3ekR6d2taaHVETjd3MFA4SFpJMHRieG1WRG5sZHU5aWsrSkJXUFRJSTk4VlFoanIK",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEIyMTJCODc3MUMyRkZERDIKUldUUy9TOGNkN2dTc2llTmpHSC9LczAzZi85bk1lU2RuYzV4RlpFbEhsMXgxbm5qWk4rNUhIQXUK",
       "endpoints": [
         "https://github.com/taylorivanoff/outlook-web-windows/releases/latest/download/latest.json"
       ],
